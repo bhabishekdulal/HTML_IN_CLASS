@@ -9,7 +9,7 @@ body {
 }
 
 .container {
-  max-width: 800px;
+  max-width: 900px;
   margin: 0 auto;
 }
 
@@ -24,6 +24,10 @@ h1 {
   margin: 0 0 16px;
 }
 
+.section-heading {
+  margin: 36px 0 12px;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
@@ -35,7 +39,26 @@ caption {
   margin-bottom: 8px;
 }
 
-/* Column group colors */
+th,
+td {
+  border: 1px solid #5c6b73;
+  padding: 12px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+th {
+  font-weight: bold;
+}
+
+.sub-label {
+  display: block;
+  font-size: 12px;
+  font-weight: normal;
+  margin-top: 2px;
+}
+
+/* Marksheet table column colors */
 .col-details {
   background-color: #f0f0f0;
 }
@@ -48,19 +71,24 @@ caption {
   background-color: #e8f5e9;
 }
 
-th,
-td {
-  border: 1px solid #888;
-  padding: 12px;
-  text-align: center;
+/* Timetable column colors */
+.col-day,
+.col-room {
+  background-color: #f1f3f5;
 }
 
-th {
-  font-weight: bold;
+.col-morning {
+  background-color: #eaf2ff;
 }
 
-.sub-label {
-  display: block;
-  font-size: 12px;
-  font-weight: normal;
+.col-break {
+  background-color: #fff0c2;
+}
+
+.col-afternoon {
+  background-color: #eaf7ec;
+}
+
+.break-cell {
+  font-size: 15px;
 }
